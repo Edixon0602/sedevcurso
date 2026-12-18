@@ -1,8 +1,8 @@
 # Plan Maestro — Primer Curso de Desarrollo Moderno con IA
 
 ## 1. Ficha del curso
-- **Público principal:** Dueños de negocio y emprendedores en Venezuela y LATAM que quieren crear sus propias soluciones de software sin depender de agencias (público secundario: principiantes que quieren iniciar en desarrollo moderno).
-- **Promesa central:** En 3 semanas dominas el método profesional para diseñar, construir y desplegar software real con IA sin memorizar código — para **ahorrar miles de dólares** creando las herramientas internas de tu negocio, o **generar ingresos** montando tu propio negocio de software y soluciones con IA para otras empresas.
+- **Público principal:** Principiantes y emprendedores en Venezuela y LATAM que quieren ganar dinero creando y vendiendo software a medida con IA para negocios (público secundario: dueños de negocio que quieren automatizar y crear sus propias herramientas internas).
+- **Promesa central:** En 3 semanas aprendes a planificar, construir y publicar aplicaciones web funcionales con IA sin memorizar código — para **generar ingresos** ofreciendo desarrollo a medida a negocios locales o remotos, o **automatizar procesos** en tu propia empresa.
 - **Formato:** 100% grabado en cápsulas cortas (10–20 min por video) con liberación semanal (entrega por goteo) + 1 entregable práctico por semana.
 - **Herramienta principal:** Antigravity *(+ demostración bonus de OpenCode en el Módulo 2 para mostrar que el método es independiente de la herramienta)*.
 - **Proyecto de referencia del instructor:** **Sistema de Reservas + Mini-CRM de clientes**
@@ -53,7 +53,7 @@
 4. **Despliegue moderno sin dolor:** Publicar la app en producción en una URL real (y conectar dominio propio) + flujo seguro para hacer mejoras sin tumbar lo que ya usan tus clientes.
 5. **Vida después del lanzamiento:** Cómo revisar logs cuando algo falla, respaldos básicos y control de costos/límites de planes gratuitos y APIs.
 
-- **Entregable Semana 3:** Aplicación publicada en internet, con su panel privado protegido y lista para compartir con clientes reales.
+- **Entregable Semana 3:** Aplicación publicada en internet, con su panel privado protegido y lista para mostrar como portafolio o entregar a un cliente real.
 
 ---
 
@@ -78,9 +78,9 @@
    - Publicar landing simple (hecha con Antigravity) con video demo, temario y botón hacia WhatsApp / lista de espera.
 2. **Semanas 2 y 3 — Contenido orgánico y preventa (TikTok ~4k + IG):**
    - Publicar 4–6 videos cortos mostrando resultados reales y dolores concretos:
-     - *Cuánto cobra una agencia por un sistema de reservas vs. construirlo con IA.*
-     - *Por qué el vibe coding se rompe en producción (3 errores de seguridad).*
-     - *Cómo dividir un proyecto en Antigravity para que la IA no rompa archivos.*
+     - *Cómo pasar de cero a vender tu primer sistema web a un negocio usando agentes de IA.*
+     - *Por qué nadie te va a pagar por una app hecha en vibe coding (3 errores de seguridad).*
+     - *Cómo dividir un proyecto en Antigravity para que la IA no rompa archivos al crecer.*
    - Llevar interesados a un grupo de WhatsApp de prelanzamiento (solo mensajes de admin) o directo al cierre por WhatsApp.
    - Abrir ventana de preventa (5–7 días) a precio de Edición Fundadora (\$39–\$49).
    - *(Opcional)* Pautar \$5–\$10/día **solo** al video orgánico de TikTok/IG que haya tenido mejor respuesta.
